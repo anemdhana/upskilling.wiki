@@ -1,10 +1,10 @@
-# Commit Comparison: Initial commit -> Order model + sample endpoint
+# Commit Comparison: Initial commit → Order model + sample endpoint
 
 Compare link: https://github.com/anemdhana/upskilling/compare/65e6e90...d573a53
 
 ## What changed (high level)
 - Added Spring Boot project scaffold and Maven wrapper
-- Added Order entity, repository, and sample REST endpoint
+- Added `Order` entity, repository, and sample REST endpoint
 - Added project config and tests
 
 ## File summary (from git diff --stat)
