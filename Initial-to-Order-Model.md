@@ -7,7 +7,7 @@ Compare link: https://github.com/anemdhana/upskilling/compare/65e6e90...d573a53
 - Added `Order` entity, repository, and sample REST endpoint
 - Added project config and tests
 
-## File summary (from git diff --stat)
+## File summary (ignored excluded)
 - 11 files changed, 736 insertions(+)
 - New files:
   - order-service/.gitattributes
